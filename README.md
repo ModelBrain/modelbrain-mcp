@@ -6,6 +6,8 @@
 
 This package is a thin [MCP](https://modelcontextprotocol.io) stdio client for it. If you sync your memory to your other computers or share it with a team, the copy ModelBrain stores is encrypted on your computer first, and ModelBrain does not hold the key.
 
+ModelBrain can also publish websites. With ModelBrain Live, ask your assistant to build a site and say "publish it": it goes online at yourname.modelbrain.app, with forms that email you, visitor numbers, preview and undo, and your own domain if you want one. The free plan is one site. See [modelbrain.net/live.html](https://modelbrain.net/live.html) and [six example sites](https://modelbrain.app/examples).
+
 This package does not install or bundle ModelBrain. It connects to the ModelBrain desktop app already running on your machine.
 
 ## If ModelBrain is not installed
