@@ -46,6 +46,8 @@ Most MCP clients run a server with `npx`. Point your client's MCP config at:
 
 Claude Desktop, Claude Code and Cursor users do not need this: ModelBrain's own app registers itself with those clients directly. See [modelbrain.net/docs](https://modelbrain.net/docs.html) for the full tool surface (14 tools: `remember`, `recall`, `list_memories`, `expand`, `forget`, six partition tools, `diagnostics`, `usage`, `ping`) and the [connect guides](https://modelbrain.net/docs.html#guides) for other clients.
 
+If this is useful to you, a star on GitHub helps other people find it.
+
 ## License
 
 MIT, for this wrapper package. ModelBrain itself is separate, proprietary software; see [modelbrain.net](https://modelbrain.net) for its own terms.
