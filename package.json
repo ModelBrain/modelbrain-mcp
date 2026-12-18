@@ -1,7 +1,7 @@
 {
   "name": "modelbrain-mcp",
   "version": "0.1.5",
-  "description": "MCP client for ModelBrain, a local-first memory layer that gives Claude, ChatGPT and Cursor one shared memory, kept on your own computer. Connects to the ModelBrain desktop app already running on your computer; does not bundle ModelBrain itself.",
+  "description": "MCP client for ModelBrain Memory, which gives Claude, ChatGPT and Cursor one shared memory on your own computer. Part of ModelBrain, the AI workspace that keeps your work when you change AI. Connects to the ModelBrain desktop app already running on your computer; does not bundle ModelBrain itself.",
   "bin": {
     "modelbrain-mcp": "bin/modelbrain-mcp.js"
   },
